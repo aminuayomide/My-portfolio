@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/jpeg" href="icon 2.jpg" />
+
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+</head>
+<body class="contact-page">
+    <header>
+        <nav class="navbar">
+            <div class="logo">MyPortfolio</div>
+            
+            <div class="hamburger" id="hamburger">
+                <i data-lucide="menu"></i>
+            </div>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="project.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main style="flex: 1;">
+        <section id="contact" class="page">
+            <h2 class="page-title">
+                <i data-lucide="mail"></i> Get In Touch
+            </h2>
+            <div class="contact-content">
+                <p>
+                    I'm currently open to new opportunities and collaborations. If you have a project in mind or just want to say hello, feel free to reach out!
+                </p>
+                <a href="mailto:aminuayomide08@gmail.com" class="btn btn-primary">Send Email</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p class="footer-text">
+            &copy; 2025 Abdulquawiyu. All rights reserved.
+        </p>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            lucide.createIcons();
+
+            const hamburger = document.getElementById("hamburger");
+            const navLinks = document.getElementById("nav-links");
+
+            hamburger.addEventListener("click", () => {
+                navLinks.classList.toggle("active");
+            });
+        });
+    </script>
+</body>
+</html>

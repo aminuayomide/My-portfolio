@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Me - Abdulquawiyu</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/lucide" defer></script>
+
+  <script>
+    // Initialize Lucide icons and handle hamburger + active link
+    document.addEventListener('DOMContentLoaded', function () {
+      lucide.createIcons();
+
+      const currentPath = window.location.pathname.split('/').pop();
+      const navLinks = document.querySelectorAll('.nav-links li a');
+      navLinks.forEach(link => {
+        if (link.getAttribute('href') === currentPath) {
+          link.classList.add('active');
+        }
+      });
+
+      const hamburger = document.getElementById('hamburger');
+      const navList = document.getElementById('nav-links');
+
+      hamburger.addEventListener('click', () => {
+        navList.classList.toggle('active');
+      });
+    });
+  </script>
+</head>
+
+<body class="about-page">
+  <header>
+    <nav class="navbar">
+      <div class="logo">MyPortfolio</div>
+
+      <div class="hamburger" id="hamburger">
+        <i data-lucide="menu"></i>
+      </div>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="project.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about-section">
+      <h2 class="page-title">
+        <i data-lucide="user-round"></i>
+        About Me
+      </h2>
+
+      <div class="about-content">
+        <div class="about-photo">
+          <img src="my picture.jpg" alt="Professional portrait of Abdulquawiyu" />
+        </div>
+        <div class="about-text">
+          <p>
+            Hi, I'm Abdulquawiyu — an aspiring computer engineer passionate about building smart, user-focused technology.
+          </p>
+          <p>
+            I specialize in creating clean, responsive websites using tools like HTML, CSS, JavaScript, React, and Node.js. My goal is always to build interfaces that are both functional and visually appealing.
+          </p>
+          <p>
+            Beyond web development, I'm exploring Web3 and blockchain, working on decentralized apps and smart contracts. I enjoy learning about new technologies and how they can shape a more open and secure digital future.
+          </p>
+          <p>
+            I believe tech should be both impactful and accessible, and I'm always learning, experimenting, and pushing boundaries to create real value through code.
+          </p>
+
+          <h3>Core Skills & Tools:</h3>
+          <ul class="skills-list">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript (ES6+)</li>
+            <li>React.js</li>
+            <li>Node.js</li>
+            <li>Git & GitHub</li>
+            <li>Responsive Design</li>
+            <li>Figma</li>
+            <li>UI/UX Principles</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p class="footer-text">
+      &copy; 2025 Abdulquawiyu. All rights reserved.
+    </p>
+  </footer>
+</body>
+</html>

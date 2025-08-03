@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Project</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      lucide.createIcons();
+
+      // Highlight active link
+      const currentPath = window.location.pathname.split('/').pop();
+      const navLinks = document.querySelectorAll('.nav-links li a');
+      navLinks.forEach(link => {
+        if (link.getAttribute('href') === currentPath) {
+          link.classList.add('active');
+        }
+      });
+
+      // Hamburger toggle
+      const hamburger = document.getElementById('hamburger');
+      const navList = document.getElementById('nav-links');
+
+      hamburger.addEventListener('click', () => {
+        navList.classList.toggle('active');
+      });
+    });
+  </script>
+</head>
+<body class="project-page">
+
+  <!-- Navigation Bar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">MyPortfolio</div>
+
+      <div class="hamburger" id="hamburger">
+        <i data-lucide="menu"></i>
+      </div>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="project.html" class="active">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Projects Section -->
+  <section id="projects" class="page">
+    <h2 class="page-title">
+      <i data-lucide="folder-kanban"></i>
+      My Projects
+    </h2>
+    <div class="projects-grid">
+      <!-- Project Card 1 -->
+      <div class="project-card">
+        <img src="ghji.png" alt="Project 1 Screenshot" />
+        <div class="project-card-content">
+          <h3>Login Page</h3>
+          <p>A user-friendly login page built with HTML, CSS, and JavaScript, featuring form validation and responsive design.</p>
+          <a href="https://login-page-ebon-tau.vercel.app">View Project &rarr;</a>
+        </div>
+      </div>
+
+      <!-- Project Card 2 -->
+      <div class="project-card">
+        <img src="sign up.png" alt="Project 2 Screenshot" />
+        <div class="project-card-content">
+          <h3>Sign Up Page</h3>
+          <p>A user-friendly sign up page built with HTML, CSS, and JavaScript, featuring form validation and responsive design.</p>
+          <a href="https://sign-up-page-ten-woad.vercel.app">View Project &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p class="footer-text">
+      &copy; 2025 Abdulquawiyu. All rights reserved.
+    </p>
+  </footer>
+</body>
+</html>
